@@ -124,7 +124,7 @@ public class allDonorDetails extends javax.swing.JFrame {
         Connection con= ConnectionProvider.getCon();
         Statement st = con.createStatement();
         ResultSet rs = st.executeQuery("select *from donor");
-        jTable1.setAutoResizeMode(JTable1.AUTO_RESIZE_OFF);
+        jTable1.setAutoResizeMode(javax.swing.JTable.AUTO_RESIZE_OFF);
        jTable1.setModel(DbUtils.resultSetToTableModel(rs));
         }
         catch(Exception e)
